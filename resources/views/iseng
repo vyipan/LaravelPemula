@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Sinau laravel</title>
+</head>
+<body>
+    <section class="relative bg-white dark:bg-gray-900 min-h-[90vh] flex items-center transition-colors duration-300">
+  <div class="container mx-auto px-4 sm:px-6 lg:px-8 py-16">
+    <div class="max-w-3xl mx-auto text-center">
+      <!-- Badge -->
+      <div class="inline-flex items-center gap-2 bg-gray-100 dark:bg-gray-800 hover:bg-gray-200 dark:hover:bg-gray-700 transition-colors duration-300 rounded-full px-4 py-2 mb-8">
+        <span class="w-2 h-2 bg-lime-600 dark:bg-lime-500 rounded-full"></span>
+        <span class="text-sm font-medium text-gray-700 dark:text-gray-300">Version 3.0 wil coming</span>
+      </div>
+
+      <!-- Main Heading -->
+      <h1 class="text-4xl sm:text-5xl md:text-6xl font-bold text-gray-900 dark:text-white mb-6 leading-tight">
+        Build better the website
+        <br>
+        <span class="text-lime-600 dark:text-lime-400">faster than ever</span>
+      </h1>
+
+      <!-- Subheading -->
+      <p class="text-lg sm:text-xl text-gray-600 dark:text-gray-300 mb-10 max-w-2xl mx-auto leading-relaxed">
+        please donate before using the tools
+      </p>
+
+      <!-- CTA Buttons -->
+      <div class="flex flex-col sm:flex-row gap-4 justify-center mb-12">
+        <button class="px-8 py-3 bg-lime-600 dark:bg-lime-500 text-white font-medium rounded-lg hover:bg-lime-700 dark:hover:bg-lime-600 transition-colors duration-300 shadow-sm hover:shadow-md dark:shadow-gray-800/50">
+          Start free for 1 hour
+        </button>
+        <button class="px-8 py-3 bg-white dark:bg-gray-800 text-gray-700 dark:text-gray-300 font-medium rounded-lg border border-gray-300 dark:border-gray-700 hover:border-gray-400 dark:hover:border-gray-600 transition-colors duration-300 shadow-sm dark:shadow-gray-800/30">
+          <span class="flex items-center justify-center gap-2">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.752 11.168l-3.197-2.132A1 1 0 0010 10v4a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z"/>
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+            </svg>
+            <a href="https://www.youtube.com/watch?v=7mrwndoqyMk">please watch the demonstration video first</a>
+          </span>
+        </button>
+      </div>
+
+<!-- Skeleton Table -->
+<div class="w-full bg-white dark:bg-gray-800 rounded-xl shadow-sm border border-gray-200 dark:border-gray-700 overflow-hidden animate-pulse">
+  <!-- Table header -->
+  <div class="border-b border-gray-200 dark:border-gray-700 px-6 py-4">
+    <div class="h-6 bg-gray-300 dark:bg-gray-700 rounded w-1/4"></div>
+  </div>
+  
+  <!-- Table content -->
+  <div class="divide-y divide-gray-200 dark:divide-gray-700">
+    <!-- Row 1 -->
+    <div class="px-6 py-4">
+      <div class="flex items-center justify-between">
+        <div class="flex items-center">
+          <div class="w-8 h-8 rounded-full bg-gray-300 dark:bg-gray-700 mr-3"></div>
+          <div class="space-y-2">
+            <div class="h-4 bg-gray-300 dark:bg-gray-700 rounded w-32"></div>
+            <div class="h-3 bg-gray-300 dark:bg-gray-700 rounded w-24"></div>
+          </div>
+        </div>
+        <div class="space-y-2">
+          <div class="h-4 bg-gray-300 dark:bg-gray-700 rounded w-20"></div>
+          <div class="h-3 bg-gray-300 dark:bg-gray-700 rounded w-16"></div>
+        </div>
+        <div class="h-8 bg-gray-300 dark:bg-gray-700 rounded w-24"></div>
+      </div>
+    </div>
+    
+    <!-- Row 2 -->
+    <div class="px-6 py-4">
+      <div class="flex items-center justify-between">
+        <div class="flex items-center">
+          <div class="w-8 h-8 rounded-full bg-gray-300 dark:bg-gray-700 mr-3"></div>
+          <div class="space-y-2">
+            <div class="h-4 bg-gray-300 dark:bg-gray-700 rounded w-28"></div>
+            <div class="h-3 bg-gray-300 dark:bg-gray-700 rounded w-20"></div>
+          </div>
+        </div>
+        <div class="space-y-2">
+          <div class="h-4 bg-gray-300 dark:bg-gray-700 rounded w-24"></div>
+          <div class="h-3 bg-gray-300 dark:bg-gray-700 rounded w-20"></div>
+        </div>
+        <div class="h-8 bg-gray-300 dark:bg-gray-700 rounded w-24"></div>
+      </div>
+    </div>
+    
+    <!-- Row 3 -->
+    <div class="px-6 py-4">
+      <div class="flex items-center justify-between">
+        <div class="flex items-center">
+          <div class="w-8 h-8 rounded-full bg-gray-300 dark:bg-gray-700 mr-3"></div>
+          <div class="space-y-2">
+            <div class="h-4 bg-gray-300 dark:bg-gray-700 rounded w-36"></div>
+            <div class="h-3 bg-gray-300 dark:bg-gray-700 rounded w-28"></div>
+          </div>
+        </div>
+        <div class="space-y-2">
+          <div class="h-4 bg-gray-300 dark:bg-gray-700 rounded w-16"></div>
+          <div class="h-3 bg-gray-300 dark:bg-gray-700 rounded w-12"></div>
+        </div>
+        <div class="h-8 bg-gray-300 dark:bg-gray-700 rounded w-24"></div>
+      </div>
+    </div>
+  </div>
+  
+  <!-- Table footer -->
+  <div class="border-t border-gray-200 dark:border-gray-700 px-6 py-4">
+    <div class="flex items-center justify-between">
+      <div class="h-4 bg-gray-300 dark:bg-gray-700 rounded w-32"></div>
+      <div class="flex space-x-2">
+        <div class="w-8 h-8 bg-gray-300 dark:bg-gray-700 rounded"></div>
+        <div class="w-8 h-8 bg-gray-300 dark:bg-gray-700 rounded"></div>
+        <div class="w-8 h-8 bg-gray-300 dark:bg-gray-700 rounded"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+      <section class="py-20 px-6 bg-white dark:bg-gray-900">
+  <div class="max-w-6xl mx-auto">
+    <div class="text-center max-w-2xl mx-auto mb-16">
+      <h2 class="text-3xl font-bold text-gray-900 dark:text-white mb-4">Our Growth in Numbers</h2>
+      <p class="text-gray-600 dark:text-gray-400">We take pride in our numbers. They speak for our commitment to quality and community.</p>
+    </div>
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+      <div class="text-center border-r border-gray-200 dark:border-gray-800 last:border-0">
+        <div class="text-4xl font-bold text-lime-600 dark:text-lime-500 mb-2">250+</div>
+        <div class="text-sm font-medium text-gray-500 dark:text-gray-400 uppercase tracking-wider">Projects Completed</div>
+      </div>
+      <div class="text-center border-r border-gray-200 dark:border-gray-800 last:border-0">
+        <div class="text-4xl font-bold text-lime-600 dark:text-lime-500 mb-2">$10M</div>
+        <div class="text-sm font-medium text-gray-500 dark:text-gray-400 uppercase tracking-wider">Revenue Generated</div>
+      </div>
+      <div class="text-center border-r border-gray-200 dark:border-gray-800 last:border-0">
+        <div class="text-4xl font-bold text-lime-600 dark:text-lime-500 mb-2">15+</div>
+        <div class="text-sm font-medium text-gray-500 dark:text-gray-400 uppercase tracking-wider">Awards Won</div>
+      </div>
+      <div class="text-center">
+        <div class="text-4xl font-bold text-lime-600 dark:text-lime-500 mb-2">5</div>
+        <div class="text-sm font-medium text-gray-500 dark:text-gray-400 uppercase tracking-wider">Years Experience</div>
+      </div>
+    </div>
+  </div>
+</section>
+      </div>
+    </div>
+  </div>
+</section>
+</body>
+</html>
